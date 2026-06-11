@@ -1,0 +1,29 @@
+{
+  "name": "kiro-visual-agent",
+  "version": "1.0.0",
+  "description": "Visual UI Testing Agent for automated visual and UX testing of web applications",
+  "main": "src/index.js",
+  "bin": {
+    "visual-test": "./scripts/run-visual-test.js"
+  },
+  "scripts": {
+    "test": "jest --run-in-band --forceExit",
+    "test:properties": "jest --testPathPattern=properties --run-in-band --forceExit",
+    "visual-test": "node scripts/run-visual-test.js"
+  },
+  "keywords": [
+    "visual-testing",
+    "ui-testing",
+    "accessibility",
+    "puppeteer",
+    "kiro"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  },
+  "devDependencies": {
+    "fast-check": "^3.20.0",
+    "jest": "^29.7.0"
+  }
+}

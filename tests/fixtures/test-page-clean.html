@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Page - Clean (No Issues)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      color: #333333;
+      background-color: #ffffff;
+      margin: 0;
+      padding: 20px;
+      max-width: 800px;
+    }
+    
+    h1 {
+      color: #222222;
+      margin-bottom: 16px;
+    }
+    
+    h2 {
+      color: #333333;
+      margin-top: 24px;
+      margin-bottom: 12px;
+    }
+    
+    h3 {
+      color: #444444;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+    
+    p {
+      max-width: 65ch;
+      margin-bottom: 16px;
+    }
+    
+    .button {
+      display: inline-block;
+      padding: 12px 24px;
+      min-width: 44px;
+      min-height: 44px;
+      background-color: #0066cc;
+      color: #ffffff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    
+    .button:hover,
+    .button:focus {
+      background-color: #0055aa;
+      outline: 2px solid #0066cc;
+      outline-offset: 2px;
+    }
+    
+    form {
+      margin-top: 20px;
+    }
+    
+    label {
+      display: block;
+      margin-bottom: 4px;
+      font-weight: bold;
+    }
+    
+    input {
+      display: block;
+      padding: 10px;
+      margin-bottom: 16px;
+      border: 1px solid #666666;
+      border-radius: 4px;
+      font-size: 16px;
+      width: 100%;
+      max-width: 300px;
+      box-sizing: border-box;
+    }
+    
+    nav {
+      margin: 20px 0;
+    }
+    
+    nav a {
+      display: inline-block;
+      padding: 12px 16px;
+      color: #0066cc;
+      text-decoration: underline;
+    }
+    
+    nav a:hover,
+    nav a:focus {
+      color: #0044aa;
+    }
+    
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>Accessible Clean Page</h1>
+  
+  <h2>Introduction</h2>
+  <p>This is a sample page with proper accessibility and visual design. 
+     All elements follow WCAG guidelines and best practices.</p>
+  
+  <h3>Features</h3>
+  <p>The page demonstrates proper heading hierarchy, adequate color 
+     contrast, appropriate font sizes, and accessible form elements.</p>
+  
+  <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" 
+       alt="Placeholder image for demonstration" 
+       width="200" 
+       height="150">
+  
+  <h2>Contact Form</h2>
+  <form>
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name">
+    
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email">
+    
+    <button type="submit" class="button">Submit</button>
+  </form>
+  
+  <h2>Navigation</h2>
+  <nav aria-label="Main navigation">
+    <a href="/home">Home</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+  
+  <button class="button" aria-label="Open menu">Menu</button>
+</body>
+</html>

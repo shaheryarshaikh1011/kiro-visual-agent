@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Page - All Issue Types</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+    
+    /* Overlapping elements */
+    .overlap-container {
+      position: relative;
+      height: 150px;
+      margin-bottom: 20px;
+    }
+    .box1 {
+      position: absolute;
+      width: 100px;
+      height: 100px;
+      background: rgba(255, 0, 0, 0.5);
+      top: 0;
+      left: 0;
+    }
+    .box2 {
+      position: absolute;
+      width: 100px;
+      height: 100px;
+      background: rgba(0, 0, 255, 0.5);
+      top: 50px;
+      left: 50px;
+    }
+    
+    /* Overflow element */
+    .overflow-element {
+      position: absolute;
+      right: -100px;
+      width: 200px;
+      height: 50px;
+      background: orange;
+    }
+    
+    /* Small font */
+    .small-text {
+      font-size: 8px;
+      margin: 10px 0;
+    }
+    
+    /* Low contrast */
+    .low-contrast {
+      color: #cccccc;
+      background-color: #dddddd;
+      padding: 10px;
+      margin: 10px 0;
+    }
+    
+    /* Long line */
+    .long-line {
+      width: 100%;
+      max-width: none;
+      margin: 10px 0;
+    }
+    
+    /* Small touch target */
+    .small-button {
+      width: 20px;
+      height: 20px;
+      padding: 0;
+      margin: 10px 0;
+    }
+    
+    /* Hidden navigation link */
+    .hidden-link {
+      visibility: hidden;
+    }
+  </style>
+</head>
+<body>
+  <h1>Visual Testing Sample Page</h1>
+  
+  <!-- Skipped heading level (h1 -> h3) -->
+  <h3>Subheading with skipped level</h3>
+  
+  <!-- Overlapping elements -->
+  <section class="overlap-container">
+    <div class="box1">Box 1</div>
+    <div class="box2">Box 2</div>
+  </section>
+  
+  <!-- Small font text -->
+  <p class="small-text">This text is too small to read comfortably.</p>
+  
+  <!-- Low contrast text -->
+  <p class="low-contrast">This text has poor contrast with its background.</p>
+  
+  <!-- Long line of text -->
+  <p class="long-line">This is a very long line of text that exceeds the recommended 80 characters per line for optimal readability. It continues on and on to demonstrate the line length issue detection capability of the visual testing agent.</p>
+  
+  <!-- Image without alt text -->
+  <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="100" height="100">
+  
+  <!-- Small touch target -->
+  <button class="small-button">X</button>
+  
+  <!-- Form without labels -->
+  <form>
+    <input type="text" id="email" name="email" placeholder="Email">
+    <input type="password" id="password" name="password" placeholder="Password">
+    <button type="submit">Submit</button>
+  </form>
+  
+  <!-- Element with ARIA role but no label -->
+  <div role="button" tabindex="0">Click me</div>
+  
+  <!-- Navigation with issues -->
+  <nav>
+    <a href="#">Empty href link</a>
+    <a class="hidden-link" href="/page">Hidden link</a>
+  </nav>
+  
+  <!-- Overflow element -->
+  <div class="overflow-element">Overflow content</div>
+</body>
+</html>
